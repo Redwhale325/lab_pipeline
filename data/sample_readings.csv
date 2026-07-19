@@ -1,0 +1,12 @@
+sample_id,sensor_type,value,timestamp_ms
+S1001,temperature,37.1,1000
+S1001,absorbance,0.82,1050
+S1002,temperature,41.3,1100
+S1002,absorbance,0.45,1150
+S1003,temperature,37.0,1200
+S1003,absorbance,2.10,1250
+S1004,temperature,36.0,1300
+S1004,absorbance,0.10,1350
+S1005,ph,7.1,1400
+S1006,temperature,37.5,1500
+S1006,absorbance,0.95,1550
